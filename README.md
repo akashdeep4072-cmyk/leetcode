@@ -8,6 +8,7 @@
 | [0412-fizz-buzz](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/0412-fizz-buzz) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/1512-number-of-good-pairs) |
+| [2235-add-two-integers](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/2469-convert-the-temperature) |
 ## String
 |  |
