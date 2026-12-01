@@ -11,6 +11,7 @@
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/0125-valid-palindrome) |
 | [0412-fizz-buzz](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
@@ -60,5 +61,6 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
