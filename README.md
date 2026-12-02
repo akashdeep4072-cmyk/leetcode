@@ -23,6 +23,7 @@
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/0015-3sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/0238-product-of-array-except-self) |
@@ -53,6 +54,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/0015-3sum) |
 | [0217-contains-duplicate](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/0268-missing-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -68,6 +70,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/akashdeep4072-cmyk/leetcode/tree/master/0283-move-zeroes) |
 ## Binary Search
